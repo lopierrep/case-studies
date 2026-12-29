@@ -1,6 +1,8 @@
 # Ishizue: a finance app where balances are computed, not typed
 
-Personal finance PWA that works out balances, card debt and a year-end projection from bank emails and statements. I designed it and built it with AI pair-programming.
+Personal finance PWA that works out balances, card debt and a year-end projection from bank emails and statements.
+
+> **Built with AI.** The code is written with Claude Code. The problem, the domain model and the decisions below are mine. [How I split the work](#working-with-ai)
 
 **[Open the demo](https://ishizue-pwa.vercel.app/?guest=true)** (synthetic data, no account needed) · The source code is private.
 
