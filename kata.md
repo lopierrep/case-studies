@@ -4,7 +4,7 @@ The rules, skills and checks that every one of my projects shares when I work wi
 
 > **Built with AI.** Most of the text and scripts are written with Claude Code. The problems come from my own daily work, and I approve each rule before it applies. [How I split the work](#who-does-what)
 
-The repository is private because it also holds account details and client work. Parts of it come from other people: [credits](#credits).
+The repository is private because it also holds account details. Parts of it come from other people: [credits](#credits).
 
 ## The problem
 
