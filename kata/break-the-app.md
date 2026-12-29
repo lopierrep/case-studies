@@ -1,6 +1,6 @@
 ---
 name: break-the-app
-description: Use when a TypeScript app's fast-check battery must reach every write path, or any app must be hunted for bugs before a release; returns a coverage gate, SQL invariants and failing tests. Triggers: "rompe la app", "busca errores antes de lanzar", "monta la batería aleatoria", "los tests aleatorios no lo vieron", "corre la cacería". Not for: test level (`testing-strategy-review`).
+description: 'Use when a TypeScript app''s fast-check battery must reach every write path, or any app must be hunted for bugs before a release; returns a coverage gate, SQL invariants and failing tests. Triggers: "rompe la app", "busca errores antes de lanzar", "monta la batería aleatoria", "los tests aleatorios no lo vieron", "corre la cacería". Not for: test level (`testing-strategy-review`).'
 ---
 
 # Break the app

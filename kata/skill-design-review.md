@@ -1,6 +1,6 @@
 ---
 name: skill-design-review
-description: Use when a SKILL.md was just written or edited and needs auditing before it lands in Kata/skills/, or when asked whether a skill follows the house pattern, triggers well or collides. Triggers: "revisa esta skill", "el frontmatter dispara bien?", "esta skill choca con X?", "por qué esta skill nunca dispara?", "audit my SKILL.md". Not for: skill vs command vs MCP (`mcp-vs-skill-vs-command`).
+description: 'Use when a SKILL.md was just written or edited and needs auditing before it lands in Kata/skills/, or when asked whether a skill follows the house pattern, triggers well or collides. Triggers: "revisa esta skill", "el frontmatter dispara bien?", "esta skill choca con X?", "por qué esta skill nunca dispara?", "audit my SKILL.md". Not for: skill vs command vs MCP (`mcp-vs-skill-vs-command`).'
 ---
 
 # Skill Design Review
